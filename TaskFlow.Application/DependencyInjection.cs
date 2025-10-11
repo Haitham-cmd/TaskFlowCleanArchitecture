@@ -11,7 +11,8 @@ namespace TaskFlow.Application
     {
         public static IServiceCollection AddApplicationDI(this IServiceCollection services)
         {
-            // Register application services here
+
+            services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(DependencyInjection).Assembly));
             return services;
         }
     }

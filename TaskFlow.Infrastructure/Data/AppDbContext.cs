@@ -3,8 +3,13 @@ using TaskFlow.Domain.Entities;
 
 namespace TaskFlow.Infrastructure.Data
 {
-    public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options)
+    public class AppDbContext : DbContext
     {
+        public AppDbContext(DbContextOptions<AppDbContext> options)
+        : base(options)
+        {
+        }
+
         public DbSet<EmployeeEntity> Employees => Set<EmployeeEntity>();
     }
 }

@@ -5,13 +5,13 @@ namespace TaskFlow.Api
 {
     public static class DependencyInjection
     {
-        public static IServiceCollection AddTaskFlowDI(this IServiceCollection services)
+        public static IServiceCollection AddAppDI(this IServiceCollection services)
         {
-            services.AddApplicationDI();
-            services.AddInfrastructureDI();
+            services.AddApplicationDI().
+                AddInfrastructureDI();
+
 
             return services;
         }
-
     }
 }
