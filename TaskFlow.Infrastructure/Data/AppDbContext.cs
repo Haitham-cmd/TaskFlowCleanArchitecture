@@ -12,7 +12,6 @@ namespace TaskFlow.Infrastructure.Data
 
         public DbSet<EmployeeEntity> Employees => Set<EmployeeEntity>();
 
-        // second day
 
     }
 }
